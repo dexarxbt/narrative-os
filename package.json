@@ -1,0 +1,44 @@
+{
+  "name": "narrative-os",
+  "version": "1.0.0",
+  "description": "Build narrative dominance on X from day zero. Agentic skill for Solana projects and founders.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "narrative-os": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write src --parser typescript"
+  },
+  "keywords": [
+    "solana",
+    "x-strategy",
+    "content-planning",
+    "narrative",
+    "hackathon",
+    "sagapad",
+    "agentic-skill",
+    "ai",
+    "social-strategy"
+  ],
+  "author": "dexarxbt",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
